@@ -1,0 +1,2 @@
+/* Compatibility entry point. The shared design system owns typography. */
+@import url("./design-system.css");

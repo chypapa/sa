@@ -1,0 +1,430 @@
+﻿{
+    "lab-microscope":  {
+                           "source":  "hero-img.jpg",
+                           "original":  "7360x4912",
+                           "main":  {
+                                        "files":  [
+                                                      {
+                                                          "w":  2400,
+                                                          "file":  "lab-microscope-2400.jpg",
+                                                          "h":  1602
+                                                      },
+                                                      {
+                                                          "w":  1280,
+                                                          "file":  "lab-microscope-1280.jpg",
+                                                          "h":  854
+                                                      }
+                                                  ],
+                                        "palette":  {
+                                                        "avg":  "#b5b8ba",
+                                                        "dark":  "#8b9095",
+                                                        "mid":  "#b5bcc0",
+                                                        "light":  "#f3f4f8",
+                                                        "vivid":  "#a6958a"
+                                                    }
+                                    }
+                       },
+    "lab-analyzer":  {
+                         "source":  "horizont-scroll.jpg",
+                         "original":  "4131x2707",
+                         "main":  {
+                                      "files":  [
+                                                    {
+                                                        "w":  2400,
+                                                        "file":  "lab-analyzer-2400.jpg",
+                                                        "h":  1573
+                                                    },
+                                                    {
+                                                        "w":  1280,
+                                                        "file":  "lab-analyzer-1280.jpg",
+                                                        "h":  839
+                                                    }
+                                                ],
+                                      "palette":  {
+                                                      "avg":  "#4c5256",
+                                                      "dark":  "#313230",
+                                                      "mid":  "#4a5355",
+                                                      "light":  "#6581b8",
+                                                      "vivid":  "#669ac1"
+                                                  }
+                                  }
+                     },
+    "lab-autosampler":  {
+                            "source":  "julia-koblitz-3-ELU86CTWM-unsplash.jpg",
+                            "original":  "4592x3448",
+                            "main":  {
+                                         "files":  [
+                                                       {
+                                                           "w":  2400,
+                                                           "file":  "lab-autosampler-2400.jpg",
+                                                           "h":  1802
+                                                       },
+                                                       {
+                                                           "w":  1280,
+                                                           "file":  "lab-autosampler-1280.jpg",
+                                                           "h":  961
+                                                       }
+                                                   ],
+                                         "palette":  {
+                                                         "avg":  "#8798af",
+                                                         "dark":  "#3d5979",
+                                                         "mid":  "#96a1ac",
+                                                         "light":  "#cfe3ff",
+                                                         "vivid":  "#4569a4"
+                                                     }
+                                     }
+                        },
+    "lab-tubes":  {
+                      "source":  "marvin-radke-VJgPpvmTKOQ-unsplash.jpg",
+                      "original":  "3641x5461",
+                      "main":  {
+                                   "files":  [
+                                                 {
+                                                     "w":  2400,
+                                                     "file":  "lab-tubes-2400.jpg",
+                                                     "h":  1600
+                                                 },
+                                                 {
+                                                     "w":  1280,
+                                                     "file":  "lab-tubes-1280.jpg",
+                                                     "h":  853
+                                                 }
+                                             ],
+                                   "palette":  {
+                                                   "avg":  "#a1aab8",
+                                                   "dark":  "#8a98a8",
+                                                   "mid":  "#a2acbd",
+                                                   "light":  "#c1cee1",
+                                                   "vivid":  "#9aabc7"
+                                               }
+                               },
+                      "portrait":  {
+                                       "files":  [
+                                                     {
+                                                         "w":  1100,
+                                                         "file":  "lab-tubes-portrait-1100.jpg",
+                                                         "h":  1467
+                                                     }
+                                                 ],
+                                       "palette":  {
+                                                       "avg":  "#afb5bc",
+                                                       "dark":  "#8b8b8d",
+                                                       "mid":  "#a5b3cb",
+                                                       "light":  "#f3f0e5",
+                                                       "vivid":  "#a5b3cb"
+                                                   }
+                                   }
+                  },
+    "lab-tray":  {
+                     "source":  "pexels-pavel-danilyuk-8442020.jpg",
+                     "original":  "3466x5192",
+                     "main":  {
+                                  "files":  [
+                                                {
+                                                    "w":  2400,
+                                                    "file":  "lab-tray-2400.jpg",
+                                                    "h":  1600
+                                                },
+                                                {
+                                                    "w":  1280,
+                                                    "file":  "lab-tray-1280.jpg",
+                                                    "h":  853
+                                                }
+                                            ],
+                                  "palette":  {
+                                                  "avg":  "#53595c",
+                                                  "dark":  "#121c1e",
+                                                  "mid":  "#626568",
+                                                  "light":  "#9a9b9b",
+                                                  "vivid":  "#263543"
+                                              }
+                              },
+                     "portrait":  {
+                                      "files":  [
+                                                    {
+                                                        "w":  1100,
+                                                        "file":  "lab-tray-portrait-1100.jpg",
+                                                        "h":  1467
+                                                    }
+                                                ],
+                                      "palette":  {
+                                                      "avg":  "#505759",
+                                                      "dark":  "#192325",
+                                                      "mid":  "#41484a",
+                                                      "light":  "#a5a7a5",
+                                                      "vivid":  "#050f11"
+                                                  }
+                                  }
+                 },
+    "rnimu-building":  {
+                           "source":  "fe9301db-b243-43d1-b382-48d1ca8dbb85.png",
+                           "original":  "1682x935",
+                           "main":  {
+                                        "files":  [
+                                                      {
+                                                          "w":  1680,
+                                                          "file":  "rnimu-building-1680.jpg",
+                                                          "h":  934
+                                                      },
+                                                      {
+                                                          "w":  960,
+                                                          "file":  "rnimu-building-960.jpg",
+                                                          "h":  534
+                                                      }
+                                                  ],
+                                        "palette":  {
+                                                        "avg":  "#676359",
+                                                        "dark":  "#37342a",
+                                                        "mid":  "#62584d",
+                                                        "light":  "#abb1b1",
+                                                        "vivid":  "#070b00"
+                                                    }
+                                    }
+                       },
+    "hero-genome":  {
+                        "source":  "image 260.png",
+                        "original":  "1792x1000",
+                        "main":  {
+                                     "files":  [
+                                                   {
+                                                       "w":  1792,
+                                                       "file":  "hero-genome-1792.jpg",
+                                                       "h":  1000
+                                                   },
+                                                   {
+                                                       "w":  1280,
+                                                       "file":  "hero-genome-1280.jpg",
+                                                       "h":  714
+                                                   }
+                                               ],
+                                     "palette":  {
+                                                     "avg":  "#4c6d80",
+                                                     "dark":  "#214759",
+                                                     "mid":  "#336a89",
+                                                     "light":  "#95b0c0",
+                                                     "vivid":  "#4a8db7"
+                                                 }
+                                 }
+                    },
+    "hero-microscope-top":  {
+                                "source":  "image 247.png",
+                                "original":  "1792x1000",
+                                "main":  {
+                                             "files":  [
+                                                           {
+                                                               "w":  1792,
+                                                               "file":  "hero-microscope-top-1792.jpg",
+                                                               "h":  1000
+                                                           },
+                                                           {
+                                                               "w":  1280,
+                                                               "file":  "hero-microscope-top-1280.jpg",
+                                                               "h":  714
+                                                           }
+                                                       ],
+                                             "palette":  {
+                                                             "avg":  "#90adc3",
+                                                             "dark":  "#577b9b",
+                                                             "mid":  "#97b3c9",
+                                                             "light":  "#d2ebff",
+                                                             "vivid":  "#4c89b7"
+                                                         }
+                                         }
+                            },
+    "hero-pipette":  {
+                         "source":  "image 259.png",
+                         "original":  "1792x1000",
+                         "main":  {
+                                      "files":  [
+                                                    {
+                                                        "w":  1792,
+                                                        "file":  "hero-pipette-1792.jpg",
+                                                        "h":  1000
+                                                    },
+                                                    {
+                                                        "w":  1280,
+                                                        "file":  "hero-pipette-1280.jpg",
+                                                        "h":  714
+                                                    }
+                                                ],
+                                      "palette":  {
+                                                      "avg":  "#7fb1d1",
+                                                      "dark":  "#3e82ad",
+                                                      "mid":  "#66afdc",
+                                                      "light":  "#dff1f9",
+                                                      "vivid":  "#3592c5"
+                                                  }
+                                  }
+                     },
+    "hero-scientist":  {
+                           "source":  "image 246.png",
+                           "original":  "1792x1000",
+                           "main":  {
+                                        "files":  [
+                                                      {
+                                                          "w":  1792,
+                                                          "file":  "hero-scientist-1792.jpg",
+                                                          "h":  1000
+                                                      },
+                                                      {
+                                                          "w":  1280,
+                                                          "file":  "hero-scientist-1280.jpg",
+                                                          "h":  714
+                                                      }
+                                                  ],
+                                        "palette":  {
+                                                        "avg":  "#c6ccd3",
+                                                        "dark":  "#869db9",
+                                                        "mid":  "#d6e0ea",
+                                                        "light":  "#f5fbfd",
+                                                        "vivid":  "#869db9"
+                                                    }
+                                    }
+                       },
+    "hero-flask":  {
+                       "source":  "image 266.png",
+                       "original":  "1792x1000",
+                       "main":  {
+                                    "files":  [
+                                                  {
+                                                      "w":  1792,
+                                                      "file":  "hero-flask-1792.jpg",
+                                                      "h":  1000
+                                                  },
+                                                  {
+                                                      "w":  1280,
+                                                      "file":  "hero-flask-1280.jpg",
+                                                      "h":  714
+                                                  }
+                                              ],
+                                    "palette":  {
+                                                    "avg":  "#95a5ab",
+                                                    "dark":  "#69757d",
+                                                    "mid":  "#a0aeb2",
+                                                    "light":  "#d0ecf7",
+                                                    "vivid":  "#aecdd5"
+                                                }
+                                }
+                   },
+    "support-specialist":  {
+                               "source":  "image 254.png",
+                               "original":  "1792x1000",
+                               "main":  {
+                                            "files":  [
+                                                          {
+                                                              "w":  1792,
+                                                              "file":  "support-specialist-1792.jpg",
+                                                              "h":  1000
+                                                          },
+                                                          {
+                                                              "w":  1280,
+                                                              "file":  "support-specialist-1280.jpg",
+                                                              "h":  714
+                                                          }
+                                                      ],
+                                            "palette":  {
+                                                            "avg":  "#b5bcbc",
+                                                            "dark":  "#88877f",
+                                                            "mid":  "#bbc8c8",
+                                                            "light":  "#d9e1ec",
+                                                            "vivid":  "#927b6b"
+                                                        }
+                                        },
+                               "portrait":  {
+                                                "files":  [
+                                                              {
+                                                                  "w":  800,
+                                                                  "file":  "support-specialist-portrait-800.jpg",
+                                                                  "h":  1000
+                                                              }
+                                                          ],
+                                                "palette":  {
+                                                                "avg":  "#a8abab",
+                                                                "dark":  "#767f7c",
+                                                                "mid":  "#a6b1b7",
+                                                                "light":  "#e2e6ef",
+                                                                "vivid":  "#a87e62"
+                                                            }
+                                            }
+                           },
+    "svc-robot":  {
+                      "source":  "image 265.png",
+                      "original":  "1792x1000",
+                      "main":  {
+                                   "files":  [
+                                                 {
+                                                     "w":  1280,
+                                                     "file":  "svc-robot-1280.jpg",
+                                                     "h":  714
+                                                 }
+                                             ],
+                                   "palette":  {
+                                                   "avg":  "#858c91",
+                                                   "dark":  "#5e6466",
+                                                   "mid":  "#858b93",
+                                                   "light":  "#b5bbc1",
+                                                   "vivid":  "#6d827e"
+                                               }
+                               }
+                  },
+    "svc-plates":  {
+                       "source":  "image 261.png",
+                       "original":  "1792x1000",
+                       "main":  {
+                                    "files":  [
+                                                  {
+                                                      "w":  1280,
+                                                      "file":  "svc-plates-1280.jpg",
+                                                      "h":  714
+                                                  }
+                                              ],
+                                    "palette":  {
+                                                    "avg":  "#638b9a",
+                                                    "dark":  "#506e77",
+                                                    "mid":  "#6f8b89",
+                                                    "light":  "#91c3d3",
+                                                    "vivid":  "#4891ba"
+                                                }
+                                }
+                   },
+    "svc-colonies":  {
+                         "source":  "image 274.png",
+                         "original":  "1536x1024",
+                         "main":  {
+                                      "files":  [
+                                                    {
+                                                        "w":  1280,
+                                                        "file":  "svc-colonies-1280.jpg",
+                                                        "h":  853
+                                                    }
+                                                ],
+                                      "palette":  {
+                                                      "avg":  "#7d878e",
+                                                      "dark":  "#354754",
+                                                      "mid":  "#838287",
+                                                      "light":  "#cccad1",
+                                                      "vivid":  "#274183"
+                                                  }
+                                  }
+                     },
+    "svc-equipment":  {
+                          "source":  "image 248.png",
+                          "original":  "1792x1000",
+                          "main":  {
+                                       "files":  [
+                                                     {
+                                                         "w":  1280,
+                                                         "file":  "svc-equipment-1280.jpg",
+                                                         "h":  714
+                                                     }
+                                                 ],
+                                       "palette":  {
+                                                       "avg":  "#8297ae",
+                                                       "dark":  "#6c7b8a",
+                                                       "mid":  "#7992ac",
+                                                       "light":  "#bdd0e3",
+                                                       "vivid":  "#6e8ba9"
+                                                   }
+                                   }
+                      }
+}

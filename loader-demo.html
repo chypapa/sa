@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGENE Laboratories — демо загрузки</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/style-v5.css?v=cards17">
+<link rel="stylesheet" href="assets/css/design-system-v5.css?v=layout25">
+<style>
+  /* Демо-страница: все состояния загрузки стоят на месте, чтобы их рассмотреть */
+  body { padding: 48px var(--gutter); }
+  .demo { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-20); max-width: 1400px; margin: 0 auto; }
+  .demo__item { display: grid; gap: 16px; align-content: start; padding: var(--card-padding); border-radius: var(--radius-l); background: var(--surface); }
+  .demo__item h2 {   }
+  .demo__item p {  color: var(--ink-3); }
+  .demo__screen { position: relative; height: 320px; border-radius: var(--radius); overflow: hidden; background: var(--bg);
+    display: grid; place-items: center; align-content: center; gap: 18px; color: var(--navy); }
+  .demo__screen .preloader__label { display: block; }
+  .demo .media { height: 320px; border-radius: var(--radius); }
+  .demo h1 { grid-column: 1 / -1;   }
+</style>
+</head>
+<body>
+<div class="demo">
+  <h1>Как выглядит загрузка (Helix)</h1>
+
+  <div class="demo__item">
+    <h2>1. Загрузка всей страницы</h2>
+    <div class="demo__screen">
+      <span class="helix helix--lg" aria-hidden="true"><i style="--r:0"></i><i style="--r:0"></i><i style="--r:1"></i><i style="--r:1"></i><i style="--r:2"></i><i style="--r:2"></i><i style="--r:3"></i><i style="--r:3"></i><i style="--r:4"></i><i style="--r:4"></i><i style="--r:5"></i><i style="--r:5"></i><i style="--r:6"></i><i style="--r:6"></i></span>
+      <span class="preloader__label">AGENE</span>
+    </div>
+    <p>Этот экран всплывает поверх сайта — его предлагаю убрать.</p>
+  </div>
+
+  <div class="demo__item">
+    <h2>2. Фото, пока грузится</h2>
+    <div class="media" style="--tone:#c7d3e0">
+      <span class="helix media__loader" aria-hidden="true"><i style="--r:0"></i><i style="--r:0"></i><i style="--r:1"></i><i style="--r:1"></i><i style="--r:2"></i><i style="--r:2"></i><i style="--r:3"></i><i style="--r:3"></i><i style="--r:4"></i><i style="--r:4"></i><i style="--r:5"></i><i style="--r:5"></i><i style="--r:6"></i><i style="--r:6"></i></span>
+    </div>
+    <p>Фон в основном цвете будущего снимка, по центру Helix.</p>
+  </div>
+
+  <div class="demo__item">
+    <h2>3. Отправка формы</h2>
+    <div class="demo__screen" style="background:var(--bg)">
+      <button class="lm lm--dark" type="button" aria-busy="true" style="width:260px">
+        <span class="lm__metal" aria-hidden="true"></span><span class="lm__face" aria-hidden="true"></span>
+        <span class="lm__label"><span>Отправить</span><span class="helix helix--sm" aria-hidden="true"><i style="--r:0"></i><i style="--r:0"></i><i style="--r:1"></i><i style="--r:1"></i><i style="--r:2"></i><i style="--r:2"></i><i style="--r:3"></i><i style="--r:3"></i><i style="--r:4"></i><i style="--r:4"></i><i style="--r:5"></i><i style="--r:5"></i><i style="--r:6"></i><i style="--r:6"></i></span></span>
+      </button>
+    </div>
+    <p>Текст кнопки скрывается, вместо него — маленький Helix.</p>
+  </div>
+</div>
+</body>
+</html>
+
+
+
+
